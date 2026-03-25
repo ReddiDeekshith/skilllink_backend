@@ -5,7 +5,7 @@ const { Server } = require('socket.io');
 const cors    = require('cors');
 const routes  = require('./routes/index');
 const setupSocket = require('./socket/socketHandler');
-
+const axios = require('axios'); 
 const app    = express();
 const server = http.createServer(app);
 
@@ -45,14 +45,29 @@ app.use((req, res) =>
 setupSocket(io);
 
 const PORT = process.env.PORT || 3000;
+
+
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`
   ╔══════════════════════════════════════════════╗
-  ║   SkillLink Backend running on port ${PORT}     ║
+  ║   SkillLink Backend running on port ${PORT}  ║
   ║   Open on all interfaces (0.0.0.0)           ║
   ║   Transports: polling + websocket            ║
   ╚══════════════════════════════════════════════╝
   `);
+
+  // Call API every 5 minutes
+  setInterval(async () => {
+    try {
+      const response = await axios.get('https://your-api-url.com/endpoint');
+
+      console.log('API called successfully:', new Date().toLocaleTimeString());
+      // console.log(response.data); // optional
+
+    } catch (error) {
+      console.error('Error calling API:', error.message);
+    }
+  }, 5 * 60 * 1000); // 5 minutes in milliseconds
 });
 
 module.exports = { app, server, io };
