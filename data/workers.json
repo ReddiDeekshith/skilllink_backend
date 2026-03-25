@@ -1,0 +1,24 @@
+[
+  {
+    "id": "949c9525-ed45-49b8-9daf-c18f93233e8b",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "skills": [
+      "plumber"
+    ],
+    "category": "Plumber",
+    "experience": "1",
+    "description": "hello",
+    "hourlyPrice": 200,
+    "location": {
+      "latitude": 0,
+      "longitude": 0,
+      "address": ""
+    },
+    "isTransportWorker": false,
+    "rating": 4,
+    "totalReviews": 1,
+    "isAvailable": true,
+    "createdAt": "2026-03-19T14:46:25.419Z",
+    "updatedAt": "2026-03-19T18:10:41.023Z"
+  }
+]

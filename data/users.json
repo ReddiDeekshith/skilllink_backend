@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "name": "Deekshith",
+    "email": "deekshithreddi71@gmail.com",
+    "phone": "9912514884",
+    "password": "$2a$12$8h4txsPaEBhkFNmKWzjsDu03EkyQuZhDjnxe2s5KXGB3BbeO8HsFm",
+    "profileImage": "",
+    "location": {
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "address": "Bengaluru, Karnataka"
+    },
+    "role": "worker",
+    "workerStatus": "approved",
+    "createdAt": "2026-03-19T14:46:04.355Z",
+    "updatedAt": "2026-03-19T14:47:29.931Z"
+  },
+  {
+    "id": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
+    "name": "DeekshithReddi",
+    "email": "deekshithreddi81@gmail.com",
+    "phone": "9346777984",
+    "password": "$2a$12$pORi306YLIKcTHWSoaqUg.bg4IrXrNB6KFWmfh6eXojP7SEmImckG",
+    "profileImage": "",
+    "location": {
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "address": "Mumbai, Maharashtra"
+    },
+    "role": "user",
+    "workerStatus": "not_applied",
+    "createdAt": "2026-03-19T17:55:10.737Z",
+    "updatedAt": "2026-03-19T19:16:35.630Z"
+  }
+]

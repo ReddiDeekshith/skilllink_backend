@@ -1,0 +1,26 @@
+[
+  {
+    "id": "9a9a5780-21af-4349-aeaa-1990fb72a43c",
+    "userId": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
+    "workerId": "949c9525-ed45-49b8-9daf-c18f93233e8b",
+    "startDate": "2026-03-20T00:00:00.000Z",
+    "endDate": "2026-03-23T00:00:00.000Z",
+    "status": "completed",
+    "notes": "",
+    "totalAmount": 14400,
+    "createdAt": "2026-03-19T18:05:48.051Z",
+    "updatedAt": "2026-03-19T18:10:31.418Z"
+  },
+  {
+    "id": "54baf117-eb3e-4e2c-8868-197c03276e6c",
+    "userId": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
+    "workerId": "949c9525-ed45-49b8-9daf-c18f93233e8b",
+    "startDate": "2026-03-21T00:00:00.000Z",
+    "endDate": "2026-03-23T00:00:00.000Z",
+    "status": "accepted",
+    "notes": "",
+    "totalAmount": 9600,
+    "createdAt": "2026-03-19T18:53:59.785Z",
+    "updatedAt": "2026-03-19T18:54:14.075Z"
+  }
+]

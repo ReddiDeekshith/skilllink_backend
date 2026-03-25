@@ -1,0 +1,8 @@
+# Environment files
+.env
+.env.*
+
+# Node modules (if using Node.js)
+node_modules/
+
+

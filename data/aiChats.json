@@ -1,0 +1,58 @@
+[
+  {
+    "id": "e11fdf1e-820d-4dfc-ae51-c2047ab8be39",
+    "sessionId": "b9b86157-5c17-4030-af1b-5b6a4a922f08",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "🔍 Best workers near me",
+    "response": "Here are some of our top-rated workers:\n\n1. Deekshith - Plumber (⭐ 0/5) - ₹200/hr\n\n💡 Tip: Enable location on the Home screen to see workers closest to you in the \"Recommended\" section!",
+    "createdAt": "2026-03-19T14:48:04.499Z"
+  },
+  {
+    "id": "faa5365c-292e-4938-bf7e-97d02f985ccb",
+    "sessionId": "9896f960-1aef-4d56-8db2-31260d8f9f7b",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "🔍 Best workers near me",
+    "response": "Here are some of our top-rated workers:\n\n1. Deekshith - Plumber (⭐ 0/5) - ₹200/hr\n\n💡 Tip: Enable location on the Home screen to see workers closest to you in the \"Recommended\" section!",
+    "createdAt": "2026-03-19T14:48:24.820Z"
+  },
+  {
+    "id": "8aa73a78-e3b9-40ea-8bfa-55e5ec305004",
+    "sessionId": "c07b8362-c918-4462-9359-31fb82263800",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "🗺️ How does live tracking work?",
+    "response": "Live tracking on SkillLink works for Transport Workers:\n1. When a transport worker accepts your booking, live tracking automatically activates\n2. Open your booking and tap \"Track Worker\" to see their location on the map\n3. The map uses OpenStreetMap and shows the worker's real-time GPS position\n4. Location updates happen every few seconds via real-time connection\n5. Tracking stops automatically when the booking is completed or cancelled",
+    "createdAt": "2026-03-19T14:49:43.173Z"
+  },
+  {
+    "id": "f32604c2-217e-4e73-8f5e-12d5230ea85e",
+    "sessionId": "c07b8362-c918-4462-9359-31fb82263800",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "near by best worker i want",
+    "response": "Here are some of our top-rated workers:\n\n1. Deekshith - Plumber (⭐ 0/5) - ₹200/hr\n\n💡 Tip: Enable location on the Home screen to see workers closest to you in the \"Recommended\" section!",
+    "createdAt": "2026-03-19T14:50:01.490Z"
+  },
+  {
+    "id": "4f054e33-931f-4a3e-a6c6-dfdd9c993b12",
+    "sessionId": "c07b8362-c918-4462-9359-31fb82263800",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "how may workers are there",
+    "response": "I'm here to help with SkillLink! Here are some things I can assist with:\n\n🔍 **Finding Workers** - \"Show me best workers near me\"\n📅 **Booking** - \"How do I book a worker?\"\n🗺️ **Tracking** - \"How does live tracking work?\"\n💬 **Chat & Calls** - \"How do I call a worker?\"\n👷 **Become Worker** - \"How do I become a worker?\"\n⭐ **Ratings** - \"How does the rating system work?\"\n💰 **Pricing** - \"How is pricing calculated?\"\n\nJust type your question and I'll help! 😊",
+    "createdAt": "2026-03-19T14:50:19.650Z"
+  },
+  {
+    "id": "4db3a3c0-0b7e-40e9-86aa-54e23afb11c3",
+    "sessionId": "6c7f483e-8ef4-4b99-8408-4ef4cf4794d7",
+    "userId": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
+    "message": "📅 How to book a worker?",
+    "response": "To book a worker on SkillLink:\n1. Go to the Home screen and search or browse workers\n2. Tap on a worker's profile to view their details, skills, and ratings\n3. Tap \"Book Worker\" and select your start and end dates\n4. Add any special notes or requirements\n5. Submit the booking request\n6. The worker will accept or reject your booking\n7. Once accepted, the booking status changes to \"Accepted\"\n8. The worker will update status to \"Ongoing\" when they start work\n9. After completion, you can rate and review the worker",
+    "createdAt": "2026-03-19T18:11:41.439Z"
+  },
+  {
+    "id": "19258cbb-e8d3-4fce-a4ae-2a16a5e0adf7",
+    "sessionId": "ce706a4b-e540-4b73-bae3-4cb22e04ea44",
+    "userId": "dfc5a313-63a9-44ff-accd-4160129a608d",
+    "message": "💬 How to chat or call a worker?",
+    "response": "Chat system in SkillLink:\n1. Tap the chat icon on any worker's profile to start a conversation\n2. Messages are delivered in real-time via WebSocket\n3. You can see typing indicators when the other person is typing\n4. Full message history is stored and accessible anytime\n5. Access all your conversations from the Chat tab",
+    "createdAt": "2026-03-23T16:41:32.436Z"
+  }
+]
