@@ -88,6 +88,7 @@ exports.applyAsWorker = async (req, res) => {
     const workerData = {
       id: uuidv4(),
       userId: user.id,
+      phone: user.phone,
       skills: Array.isArray(skills)
         ? skills
         : skills.split(',').map(s => s.trim()).filter(Boolean),

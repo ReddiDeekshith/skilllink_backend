@@ -77,17 +77,24 @@ async function translate(text, srcCode, tgtCode) {
 module.exports = function setupSocket(io) {
 
   io.use(async (socket, next) => {
-    try {
-      const token = socket.handshake.auth.token || socket.handshake.query.token;
-      if (!token) return next(new Error('No token'));
-      const decoded = jwt.verify(token, process.env.JWT_SECRET);
-      const user    = await findOne('users.json', 'id', decoded.id);
-      if (!user) return next(new Error('User not found'));
-      socket.userId   = user.id;
-      socket.userName = user.name;
-      next();
-    } catch (e) { next(new Error('Auth failed: ' + e.message)); }
-  });
+  try {
+    const token = socket.handshake.auth.token || socket.handshake.query.token;
+    console.log('🔑 Received token:', token ? `${token.substring(0, 20)}...` : 'NO TOKEN');
+    if (!token) return next(new Error('No token'));
+
+    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    console.log('✅ Token verified, user:', decoded.id);
+    const user = await findOne('users.json', 'id', decoded.id);
+    if (!user) return next(new Error('User not found'));
+
+    socket.userId = user.id;
+    socket.userName = user.name;
+    next();
+  } catch (e) {
+    console.error('❌ Auth failed:', e.message);
+    next(new Error('Auth failed: ' + e.message));
+  }
+});
 
   io.on('connection', (socket) => {
     const userId = socket.userId;

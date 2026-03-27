@@ -14,7 +14,7 @@
     "role": "worker",
     "workerStatus": "approved",
     "createdAt": "2026-03-19T14:46:04.355Z",
-    "updatedAt": "2026-03-19T14:47:29.931Z"
+    "updatedAt": "2026-03-27T17:35:21.616Z"
   },
   {
     "id": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
@@ -24,13 +24,13 @@
     "password": "$2a$12$pORi306YLIKcTHWSoaqUg.bg4IrXrNB6KFWmfh6eXojP7SEmImckG",
     "profileImage": "",
     "location": {
-      "latitude": 19.076,
-      "longitude": 72.8777,
-      "address": "Mumbai, Maharashtra"
+      "latitude": 0,
+      "longitude": 0,
+      "address": "Tetagunta, India"
     },
     "role": "user",
     "workerStatus": "not_applied",
     "createdAt": "2026-03-19T17:55:10.737Z",
-    "updatedAt": "2026-03-19T19:16:35.630Z"
+    "updatedAt": "2026-03-27T17:51:33.233Z"
   }
 ]

@@ -17,7 +17,7 @@
     "jsonwebtoken": "^9.0.0",
     "nodemailer": "^8.0.3",
     "proper-lockfile": "^4.1.2",
-    "socket.io": "^4.6.1",
+    "socket.io": "^3.1.2",
     "uuid": "^9.0.0"
   },
   "devDependencies": {

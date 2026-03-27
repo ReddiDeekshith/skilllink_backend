@@ -6,6 +6,7 @@ const bookingCtrl  = require('../controllers/bookingController');
 const chatCtrl     = require('../controllers/chatController');
 const aiCtrl       = require('../controllers/aiController');
 const locationCtrl = require('../controllers/locationController');
+const { translate } = require('../controllers/Translatecontroller');
 const { authMiddleware, workerMiddleware } = require('../middlewares/auth');
 
 // AUTH
@@ -46,5 +47,8 @@ router.get ('/ai/history/:sessionId',   authMiddleware, aiCtrl.getAIChatHistory)
 // LOCATION
 router.post('/location/update',         workerMiddleware, locationCtrl.updateLocation);
 router.get ('/location/:bookingId',     authMiddleware, locationCtrl.getWorkerLocation);
+
+// Translation
+router.post('/translate', translate);
 
 module.exports = router;

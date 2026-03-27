@@ -54,5 +54,13 @@
     "message": "💬 How to chat or call a worker?",
     "response": "Chat system in SkillLink:\n1. Tap the chat icon on any worker's profile to start a conversation\n2. Messages are delivered in real-time via WebSocket\n3. You can see typing indicators when the other person is typing\n4. Full message history is stored and accessible anytime\n5. Access all your conversations from the Chat tab",
     "createdAt": "2026-03-23T16:41:32.436Z"
+  },
+  {
+    "id": "9d47603a-8cfd-4cd2-a695-cc7cee45bb42",
+    "sessionId": "714048bc-df54-44d2-b4c4-198cd84195e5",
+    "userId": "0a1e7b3c-7536-4b47-8da2-4afcb9111845",
+    "message": "🔍 Best workers near me",
+    "response": "Here are some of our top-rated workers:\n\n1. Deekshith - Plumber (⭐ 4/5) - ₹200/hr\n\n💡 Tip: Enable location on the Home screen to see workers closest to you in the \"Recommended\" section!",
+    "createdAt": "2026-03-27T15:37:49.811Z"
   }
 ]
