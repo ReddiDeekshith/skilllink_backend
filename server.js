@@ -58,7 +58,7 @@ server.listen(PORT, '0.0.0.0', () => {
   // Optional: call a dummy endpoint every 5 minutes (replace URL if needed)
   setInterval(async () => {
     try {
-      const response = await axios.get('https://your-api-url.com/endpoint');
+      const response = await axios.get('https://skilllink-backend-rb0l.onrender.com/');
       console.log('API called successfully:', new Date().toLocaleTimeString());
     } catch (error) {
       console.error('Error calling API:', error.message);
