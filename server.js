@@ -9,7 +9,7 @@ const axios = require('axios');
 
 const app    = express();
 const server = http.createServer(app);
-app.use(cors({ origin: '*' }));
+app.use(cors());
 // Create Socket.IO instance with your server
 const io = new Server(server, {
   cors: {
